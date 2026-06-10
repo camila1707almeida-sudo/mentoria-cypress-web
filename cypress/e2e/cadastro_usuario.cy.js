@@ -21,7 +21,7 @@ describe('Cadastro usuario', () => {
 
         //cadastrarUsuario('nome', 'email', 'senha')
         acessarCadastro();
-
+//
 
     });
 
